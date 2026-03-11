@@ -20,6 +20,7 @@ The agent takes natural language questions about clothing store competitors and 
 
 ```
 .
+├── agent.ipynb             # Main agent notebook
 ├── pyproject.toml          # Project config and dependencies (managed by uv)
 ├── uv.lock                 # Locked dependencies
 ├── .env.example            # Required API keys template
@@ -52,7 +53,7 @@ You'll need API keys for:
 ## Running
 
 ```bash
-uv run python <script_name>.py
+uv run jupyter notebook agent.ipynb
 ```
 
-(The main agent script is still being built -- this is the initial project setup.)
+Open the notebook and run the cells to see the agent in action.
