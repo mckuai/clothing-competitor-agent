@@ -32,5 +32,9 @@ ENV/
 .DS_Store
 Thumbs.db
 
+# AI assistant
+CLAUDE.md
+.claude/
+
 # Course notebooks (external content)
 Building your first AI Agent with LangGraph/

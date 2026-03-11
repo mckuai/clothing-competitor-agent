@@ -24,7 +24,6 @@ The agent takes natural language questions about clothing store competitors and 
 ├── uv.lock                 # Locked dependencies
 ├── .env.example            # Required API keys template
 ├── .python-version         # Python version pin
-├── CLAUDE.md               # Project coding conventions
 └── README.md               # You are here
 ```
 
